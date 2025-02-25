@@ -33,7 +33,7 @@ import Info from './components/info';
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Privacy from "./components/privacy";
 import TermAndConditions from "./components/termAndConditions";
-
+import Unsuscription from './pages/unsuscription';
 
 const App = () => {
 
@@ -468,11 +468,13 @@ const App = () => {
     </div>
    }
    />
-   {/* Página de Términos y Condiciones */}
+   {/* Route Terms And Conditions */}
    <Route path="/termandconditions" element={<TermAndConditions />} />
 
-  {/* Página de Privacidad */}
+  {/* Route Privacy*/}
   <Route path="/privacy" element={<Privacy />} />
+  {/* Route Unsuscribe */}
+  <Route path="/unsuscribe" element={<Unsuscription />} />
   </Routes>
   </Router>
   );
