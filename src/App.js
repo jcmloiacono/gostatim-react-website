@@ -29,6 +29,11 @@ import termsGr from './pdfs/TermsOfServiceGr.pdf';
 import policy from './pdfs/PrivacyPolicyEn.pdf';
 import { BsFillTelephoneFill } from "react-icons/bs"
 import Info from './components/info';
+// Routes
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import Privacy from "./components/privacy";
+import TermAndConditions from "./components/termAndConditions";
+
 
 const App = () => {
 
@@ -148,7 +153,12 @@ const App = () => {
   const iOSUrl = 'https://itunes.apple.com/us/app/all-of-the-lights/id959389722?mt=8';
 
   return (
-
+      <Router>
+      <Routes>
+        {/* Página Principal */}
+        <Route
+          path="/"
+          element={
     <div className={`${theme}`}>
       {/* <CookieConsent
         location="bottom"
@@ -456,7 +466,17 @@ const App = () => {
       {/* <Join font={font} /> */}
       <Footer font={font} language={language} content={content} />
     </div>
+   }
+   />
+   {/* Página de Términos y Condiciones */}
+   <Route path="/termandconditions" element={<TermAndConditions />} />
+
+  {/* Página de Privacidad */}
+  <Route path="/privacy" element={<Privacy />} />
+  </Routes>
+  </Router>
   );
+  
 }
 
 export default App;
