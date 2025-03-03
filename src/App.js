@@ -33,7 +33,7 @@ import Info from './components/info';
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Privacy from "./components/privacy";
 import TermAndConditions from "./components/termAndConditions";
-import Unsuscription from './pages/unsuscription';
+import Unsubscribe from './pages/unsubscribe';
 
 const App = () => {
 
@@ -474,7 +474,7 @@ const App = () => {
   {/* Route Privacy*/}
   <Route path="/privacy" element={<Privacy />} />
   {/* Route Unsuscribe */}
-  <Route path="/unsuscribe" element={<Unsuscription />} />
+  <Route path="/unsubscribe" element={<Unsubscribe />} />
   </Routes>
   </Router>
   );
