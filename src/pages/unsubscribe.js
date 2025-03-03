@@ -190,7 +190,7 @@ const Unsubscribe = () => {
         <> 
         
          <h3 class="text-center pt-5" style={{marginTop:"30px"}}>{content.titleDeletion}</h3>
-         <p class="text-center">{content.titleDeletion}</p>
+         <p class="text-center">{content.subtitledeletion}</p>
          <hr style={{ background: "#ced4da", height: "2px", border: "none", flex: 1 }} />
           <div className='container'>
             <Form ref={form} id="contactForm" className="form-group required" onSubmit={handleSubmit}>
