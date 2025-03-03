@@ -14,11 +14,12 @@
         "Contact6": "Partnership Inquiry",
         "Contact7": "Advertising Inquiry",
         "Contact8": "Ask us something",
-        "Contact9": "Sumbit",
-        "Contact10": "By clicking 'Sumbit', you agree to GoStatim",
+        "Contact9": "Submit",
+        "Contact10": "By clicking 'Submit', you agree to GoStatim",
         "Contact11": "Terms of Use",
         "Contact12": "Privacy Policy",
-        "Contact13": "Why you want to delete your account",
+        "Contact13": "Why you want to delete your account?",
+        "Contact14": "Do you want to leave us your comments?",
         "Message1": "✅ Thank you for contacting us! We’ve received your message and will get back to you as soon as possible.",
         "Message2": "⛔️ There has been an error sending the message, try again.",
 
@@ -183,6 +184,7 @@
         "Contact11": "Οροί Χρήσης",
         "Contact12": "Πολιτική Απορρήτου",
         "Contact13": "Γιατί θέλετε να διαγράψετε το λογαριασμό σας",
+        "Contact14": "Θέλετε να μας αφήσετε τα σχόλιά σας;",
         "Message1": "✅ Σας ευχαριστούμε που επικοινωνήσατε μαζί μας! Έχουμε λάβει το μήνυμά σας και θα σας απαντήσουμε το συντομότερο δυνατό.",
         "Message2": "⛔️ Προέκυψε σφάλμα κατά την αποστολή του μηνύματος, δοκιμάστε ξανά.",
 

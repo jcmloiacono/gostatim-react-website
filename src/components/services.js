@@ -1,11 +1,11 @@
 import React, { useEffect } from 'react'
 import { motion, useAnimation } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import { Row, Col } from 'react-bootstrap'
+//import { Row, Col } from 'react-bootstrap'
 import Container from "@mui/material/Container";
 import Grid from "@mui/material/Grid";
 import Box from '@mui/material/Box';
-import { Typography } from '@mui/material';
+//import { Typography } from '@mui/material';
 
 const Serv = (props) => {
 

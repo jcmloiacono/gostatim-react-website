@@ -3,19 +3,19 @@ import logo from '../logos/blackWB.png';
 const TermAndConditions = () => {
   
   return (
-    <div class="container w-75">
-      <div class="w-25 mt-5">
+    <div className="container w-75" style={{ fontFamily: 'Alata, sans-serif' }}>
+      <div className="w-25 mt-5">
         <img
               alt=""
               src={logo}
               aly="logo"
-              width="110"
+              width="210"
               height="60"
               fluid="false"
               className="d-inline-block align-top"
             />
       </div>
-      <h1 class="pt-5">Terms of Use</h1>
+      <h1 style={{ fontFamily: 'Alata, sans-serif' }} className="pt-5">Terms of Use</h1>
       <p>
         The website <a href="https://www.gostatim.com">www.gostatim.com</a> and
         the app GoStatim are the property of the company RealiVobis LTD.
@@ -24,12 +24,12 @@ const TermAndConditions = () => {
         content of the website, you accept the terms of use as stated below.
       </p>
 
-      <h2>
+      <h2 style={{ fontFamily: 'Alata, sans-serif' }} >
         Terms of Service of RealiVobis LTD (the "Company") Website and the
         GoStatim Application
       </h2>
 
-      <h3>General Terms</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >General Terms</h3>
       <p>
         The use of the website{" "}
         <a href="https://www.gostatim.com">www.gostatim.com</a> and GoStatim app
@@ -46,7 +46,7 @@ const TermAndConditions = () => {
         By using the Services, you accept these Terms and Conditions.
       </p>
 
-      <h3>1. Copyright</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >1. Copyright</h3>
       <p>
         All website and app design, text, graphics, and settings are the
         intellectual property of the Company and are protected according to the
@@ -62,63 +62,63 @@ const TermAndConditions = () => {
         material, advertising, or marketing without prior written consent.
       </p>
 
-      <h3>2. Personal Data Policy</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >2. Personal Data Policy</h3>
       <p>
         The Company is the controller of the user's personal data and controls
         the processing of data on the app.
       </p>
 
-      <h4>2.1 Purpose of Data Processing</h4>
+      <h4 style={{ fontFamily: 'Alata, sans-serif' }} >2.1 Purpose of Data Processing</h4>
       <p>
         The primary purpose of processing data is to complete orders,
         communicate with users, send informational messages, confirm identity,
         and evaluate financial transactions.
       </p>
 
-      <h4>2.2 Communication</h4>
+      <h4 style={{ fontFamily: 'Alata, sans-serif' }} >2.2 Communication</h4>
       <p>
         The Company reserves the right to inform users regularly through various
         means unless the user objects.
       </p>
 
-      <h4>2.3 User Rights</h4>
+      <h4 style={{ fontFamily: 'Alata, sans-serif' }} >2.3 User Rights</h4>
       <p>
         Users have the right to access, correct, and update their personal data.
         They must notify the Company of any changes.
       </p>
 
-      <h4>2.4 Responsibility</h4>
+      <h4 style={{ fontFamily: 'Alata, sans-serif' }} >2.4 Responsibility</h4>
       <p>
         Users accept responsibility for activities under their account and must
         maintain password confidentiality. Unauthorized access should be
         reported to <a href="mailto:info@gostatim.com">info@gostatim.com</a>.
       </p>
 
-      <h3>3. Processing and Type of Personal Data – User Rights</h3>
-      <h4>3.1 Data Processing</h4>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >3. Processing and Type of Personal Data – User Rights</h3>
+      <h4 style={{ fontFamily: 'Alata, sans-serif' }} >3.1 Data Processing</h4>
       <p>The Company processes user data provided during account creation.</p>
 
-      <h4>3.2 Additional Information</h4>
+      <h4 style={{ fontFamily: 'Alata, sans-serif' }} >3.2 Additional Information</h4>
       <p>
         The Company may request additional information for registration, which
         will be processed according to these terms.
       </p>
 
-      <h3>4. User Registration on the App</h3>
-      <h4>4.1 Account Creation</h4>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >4. User Registration on the App</h3>
+      <h4 style={{ fontFamily: 'Alata, sans-serif' }} >4.1 Account Creation</h4>
       <p>
         Users must create an account to register on the app. Their personal data
         will be stored until deletion is requested.
       </p>
 
-      <h4>4.2 Annual Data Confirmation</h4>
+      <h4 style={{ fontFamily: 'Alata, sans-serif' }} >4.2 Annual Data Confirmation</h4>
       <p>
         The Company will request users to confirm and update their data
         annually. Users can update their data at any time by contacting the
         Company.
       </p>
 
-      <h3>5. Type of Personal Data</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >5. Type of Personal Data</h3>
       <p>
         Each registered user must provide the following personal data to submit
         and/or complete any order through the app:
@@ -140,19 +140,19 @@ const TermAndConditions = () => {
         of account creation on the app.
       </p>
 
-      <h4>5.2 Processing Consent</h4>
+      <h4 style={{ fontFamily: 'Alata, sans-serif' }} >5.2 Processing Consent</h4>
       <p>
         The provision of mandatory personal data and transaction details is
         necessary for contract execution and does not require user consent.
       </p>
 
-      <h4>5.3 Secure Storage</h4>
+      <h4 style={{ fontFamily: 'Alata, sans-serif' }} >5.3 Secure Storage</h4>
       <p>
         Bank account details are stored in the Company's secure storage
         environment.
       </p>
 
-      <h3>6. Data Recipients</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >6. Data Recipients</h3>
       <p>
         For the data necessary to serve any of the above processing purposes,
         the recipients of the user's data can be:
@@ -169,7 +169,7 @@ const TermAndConditions = () => {
         <li>The person responsible for delivering the order.</li>
       </ul>
 
-      <h3>7. Data Subject Rights</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >7. Data Subject Rights</h3>
       <p>
         Each registered user, as a data subject, may at any time exercise their
         rights as provided for in the General Regulation on the Protection of
@@ -203,7 +203,7 @@ const TermAndConditions = () => {
         processing before withdrawal.
       </p>
 
-      <h3>8. Acceptable Use</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >8. Acceptable Use</h3>
       <p>You must not use the Services in any way that:</p>
       <ul>
         <li>Violates any Applicable Laws.</li>
@@ -241,28 +241,28 @@ const TermAndConditions = () => {
         content if these terms are breached.
       </p>
 
-      <h3>9. Obligation of Transparency</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >9. Obligation of Transparency</h3>
       <p>
         For any information regarding data processing and protection, users may
         contact the Company at{" "}
         <a href="mailto:info@gostatim.com">info@gostatim.com</a>.
       </p>
 
-      <h3>10. Technical Protection Measures</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >10. Technical Protection Measures</h3>
       <p>
         The Company implements appropriate technical and organizational measures
         to protect personal data against destruction, loss, or unauthorized
         access.
       </p>
 
-      <h3>11. Modification of Terms and Conditions</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >11. Modification of Terms and Conditions</h3>
       <p>
         The Company reserves the right to modify any terms, services, and
         policies at any time. Users continuing to use the website and
         application will be deemed to accept and be bound by the changes.
       </p>
 
-      <h3>12. Indemnification</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >12. Indemnification</h3>
       <p>
         You agree to indemnify us for all claims brought by a third party
         against us arising out of or in connection with the content and material
@@ -272,7 +272,7 @@ const TermAndConditions = () => {
         originating from, the content that you have communicated to us.
       </p>
 
-      <h3>13. Liability</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >13. Liability</h3>
       <p>
         13.1. In case of any problems with the website or application, users are
         requested to inform the Company at the following contact details:{" "}
@@ -302,7 +302,7 @@ const TermAndConditions = () => {
         agents.
       </p>
 
-      <h3>14. Violation/Breaches</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >14. Violation/Breaches</h3>
       <p>
         We may terminate or suspend your account if we reasonably believe you
         are violating these Terms and Conditions or any applicable laws. We may
@@ -310,21 +310,21 @@ const TermAndConditions = () => {
         required by authorities.
       </p>
 
-      <h3>15. Right of Withdrawal</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >15. Right of Withdrawal</h3>
       <p>
         If you buy a product or service from a professional trader under EU
         Directive 2011/83, you may have the right to withdraw within 14 days
         under specific conditions.
       </p>
 
-      <h3>16. Payment</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >16. Payment</h3>
       <p>
         Payments may be processed through a third-party provider. All
         transactions are between you and the Company or Partner. Your payment
         options will be indicated at checkout.
       </p>
 
-      <h3>17. Final Provisions</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >17. Final Provisions</h3>
       <p>
         17.1. The Company may terminate the agreement with two months’ notice.
         You may terminate your account with one month’s notice via email.
@@ -337,7 +337,7 @@ const TermAndConditions = () => {
         rest will continue to apply.
       </p>
 
-      <h3>18. More Information</h3>
+      <h3 style={{ fontFamily: 'Alata, sans-serif' }} >18. More Information</h3>
       <p>
         For further information, you can contact the Company via email at{" "}
         <a href="mailto:info@gostatim.com">info@gostatim.com</a>.

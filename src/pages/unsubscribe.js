@@ -4,11 +4,12 @@ import emailjs from '@emailjs/browser';
 import logo from '../logos/blackWB.png';
 import logo2 from '../logos/blackW.png';
 import { Link } from 'react-scroll'
-import Switch from "react-switch";
+//import Switch from "react-switch";
 import { useInView } from "react-intersection-observer";
 import { useAnimation } from "framer-motion";
-import { Col, Row,Navbar, Nav, Form, Container } from 'react-bootstrap';
+import { Col, Row,Navbar, Nav, Form } from 'react-bootstrap';
 import Translator from '../components/data.json';
+
 
 const Unsubscribe = () => {
   //Tranlation
@@ -92,7 +93,7 @@ const Unsubscribe = () => {
     const [show, setShow] = useState(false);
     
   return (
-    <div class="container w-50 pt-5">
+    <div className="container w-50 pt-5" style={{ fontFamily: 'Alata, sans-serif' }}>
       <div className={`${theme}`}>
       <Navbar fixed="top" bg={`${theme}`} expand="lg" id="mainNav">
         <div className="container px-5">
@@ -112,16 +113,7 @@ const Unsubscribe = () => {
           <Navbar.Collapse id="navbarScroll">
             <Nav className="me-auto my-2 my-lg-0" style={{ maxHeight: '100px' }} navbarScroll>
             </Nav>
-            <Nav className='justify-content-end' navbarScroll>
-              <span className={`${font} mt-2`} >{language === 'en' ? 'Dark Mode' : 'Σκοτεινή Λειτουργία'}</span>
-              <Nav.Item>
-                <Link to="join" className={`nav-link ${font} mr-3`} smooth={true}></Link>
-              </Nav.Item>
-              <Nav.Item className="mt-1">
-                <Switch className="mt-2" height={20} width={45} offColor="#ced4da" onColor="#E0AA22" offHandleColor="#2B373B" onHandleColor="#2B373B"
-                  onChange={toggleTheme}
-                  checkedIcon uncheckedIcon checked={check} />
-              </Nav.Item>
+            <Nav className='justify-content-end' navbarScroll>  
               <Nav.Item>
                 <Link to="join" className={`nav-link ${font} mr-3`} smooth={true}></Link>
               </Nav.Item>
@@ -133,14 +125,6 @@ const Unsubscribe = () => {
               </Nav.Item>
               <Nav.Item>
                 <Link to="join" className={`nav-link ${font} mr-3`} smooth={true}></Link>
-              </Nav.Item>
-              <Nav.Item>
-                <button onClick={() => setShow(true)} className="btn-primary rounded-pill px-4 mb-10 mb-lg-0 mt-1" data-bs-toggle="modal">
-                  <span className="d-flex align-items-center">
-                    <i className="bi-chat-text-fill me-2"></i>
-                    <span className={`${font} small`}>{content.Contact}</span>
-                  </span>
-                </button>
               </Nav.Item>
             </Nav>
           </Navbar.Collapse>
@@ -189,8 +173,8 @@ const Unsubscribe = () => {
         
         <> 
         
-         <h3 class="text-center pt-5" style={{marginTop:"30px"}}>{content.titleDeletion}</h3>
-         <p class="text-center">{content.subtitledeletion}</p>
+         <h3 className="text-center pt-5" style={{marginTop:"30px", fontFamily: 'Alata, sans-serif' }} >{content.titleDeletion}</h3>
+         <p className="text-center">{content.subtitledeletion}</p>
          <hr style={{ background: "#ced4da", height: "2px", border: "none", flex: 1 }} />
           <div className='container'>
             <Form ref={form} id="contactForm" className="form-group required" onSubmit={handleSubmit}>
@@ -262,7 +246,7 @@ const Unsubscribe = () => {
               <Row className="container">
                 <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
                   <Form.Label>{content.Contact13}</Form.Label>
-                  <Form.Control name="message" as="textarea" rows={3} placeholder={content.Contact8} />
+                  <Form.Control name="message" as="textarea" rows={3} placeholder={content.Contact14} />
                 </Form.Group>
               </Row>
             </Form>
