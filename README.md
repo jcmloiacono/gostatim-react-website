@@ -1,70 +1,51 @@
-# Getting Started with Create React App
+# GoStatim React Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## English
 
-## Available Scripts
+A React website developed for GoStatim, presenting a buy now, pay later service. The site was published for the client. This repository contains the website's frontend source code.
 
-In the project directory, you can run:
+### Features represented in the code
 
-### `npm start`
+- English and Greek content for the service presentation.
+- An illustrative payment calculator, FAQ and service sections.
+- Contact form integration using EmailJS.
+- Privacy, terms and account closure pages.
+- Light and dark themes with animated interface elements.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The repository is a historical copy. External services and the current deployment have not been verified during this documentation update; the contact integration requires appropriate EmailJS configuration.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Run locally
 
-### `npm test`
+Requirements: Node.js and npm. From the project directory:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+npm ci
+npm start
+```
 
-### `npm run build`
+Create React App normally serves the site at `http://localhost:3000`. To create a production build, run `npm run build`. The project uses React, React Router, Material UI and Create React App.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Italiano
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Un sito React sviluppato per GoStatim, dedicato alla presentazione di un servizio compra ora e paga dopo. Il sito è stato pubblicato per il cliente. Questo repository contiene il codice sorgente del frontend.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Funzionalità presenti nel codice
 
-### `npm run eject`
+- Contenuti in inglese e greco per la presentazione del servizio.
+- Una calcolatrice dimostrativa dei pagamenti, FAQ e sezioni dedicate ai servizi.
+- Integrazione del modulo di contatto con EmailJS.
+- Pagine per privacy, termini e chiusura dell'account.
+- Tema chiaro e scuro con elementi animati.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Il repository è una copia storica. I servizi esterni e il deployment attuale non sono stati verificati durante questo aggiornamento della documentazione; l'integrazione dei contatti richiede una configurazione EmailJS appropriata.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Esecuzione locale
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Requisiti: Node.js e npm. Dalla cartella del progetto:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+npm ci
+npm start
+```
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Create React App serve normalmente il sito all'indirizzo `http://localhost:3000`. Per creare una build di produzione, esegui `npm run build`. Il progetto usa React, React Router, Material UI e Create React App.
